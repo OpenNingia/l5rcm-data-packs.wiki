@@ -26,3 +26,16 @@ At the time of writing the fields `update-uri` and `download-uri` are deprecated
 | *version* | This book's version, should be incremented every time the contents change
 | *min-cm-version* | The minimum L5RCM version needed to run this book; if unsure write the version you tested this book with
 |=== 
+
+== The Book content
+The content can be organized on how many files as needed, however they must respect the L5RCM format as below
+
+[source, xml]
+<?xml version="1.0" encoding="utf-8"?>
+<L5RCM>
+  <!-- book contents goes here -->
+</L5RCM>
+
+The file names are not important for the program but it's good practice to name the file after its content ( e.g. clans.xml, schools.xml, etc... )
+
+For further information on how to write the content, consult the [XML tags sidebar](_Sidebar)
