@@ -1,1 +1,1 @@
-omissis
+[Clan]
