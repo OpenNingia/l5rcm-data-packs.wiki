@@ -1,1 +1,1 @@
-[Clan]
+[Clan](Clan)
