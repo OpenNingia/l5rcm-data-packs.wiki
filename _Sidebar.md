@@ -1,5 +1,5 @@
 # XML Tags
 
-* [Clan](Clan_xml)
+* [Clan](Clan (tag))
 * [Family](Family_xml)
 * [School](School_xml)
