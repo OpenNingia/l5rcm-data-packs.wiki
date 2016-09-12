@@ -6,6 +6,6 @@
 [frame="topbot",options="header,footer"]
 |======================
 |Field |Description
-|id    |Unique identifier used by the application, should be lowercase with no whitespaces
-|name  |The Clan name, human readable
+|`id`    |Unique identifier used by the application, should be lowercase with no whitespaces
+|`name`  |The Clan name, human readable
 |======================
